@@ -1,0 +1,12 @@
+{
+  "name": "ou-mca-ai-tutor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI tutor and exam preparation app for OU MCA Artificial Intelligence 2026-27",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "license": "MIT"
+}
